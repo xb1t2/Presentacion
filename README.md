@@ -18,7 +18,7 @@ developer = {
     "rol":         ["AI Developer", "Data Engineer", "ML Engineer"],
     "foco":        ["LLMs", "RAG", "AI Agents", "Data Pipelines"],
     "stack":       ["Python", "FastAPI", "Vue.js", "Docker"],
-    "actualmente": "Construyendo soluciones con IA Generativa 🚀"
+    "actualmente": "Construyendo soluciones con IA Generativa "
 }
 ```
 
