@@ -74,8 +74,10 @@ developer = {
 
 | Certificación | Plataforma | Verificar |
 |:--------------|:----------:|:---------:|
-| 🔬 IBM Data Science Professional Certificate | ![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white) | [Ver credencial](#) |
+| 🔬 IBM Data Science Professional Certificate | ![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white) | [Ver credencial](https://coursera.org/share/eb520773a26a386159cda633e14d2465) |
 | 🧠 Machine Learning Specialization | ![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white) · DeepLearning.AI | [Ver credencial](#) |
+| 🤖 Generative AI: Prompt Engineering Basics | ![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white) | [Ver credencial](https://coursera.org/share/38725bbbf1a6061e8ea3c75ddabe915a) |
+| 🌐 Introduction to HTML, CSS & JavaScript | ![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white) | [Ver credencial](https://coursera.org/share/745f13170b1550c945c86a7ab19145d8) |
 | 🐼 Pandas | ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) | [Ver certificado](https://www.kaggle.com/learn/certification/xbits3/pandas) |
 | 🤖 Intro to Machine Learning | ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) | [Ver certificado](https://www.kaggle.com/learn/certification/xbits3/intro-to-machine-learning) |
 | 📈 Intermediate Machine Learning | ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) | [Ver certificado](https://www.kaggle.com/learn/certification/xbits3/intermediate-machine-learning) |
