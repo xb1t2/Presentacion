@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f35,100:58A6FF&height=200&section=header&text=Alejandro&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Developer%20%7C%20Data%20Engineer%20%7C%20Machine%20Learning&descAlignY=58&descSize=18&animation=fadeIn"/>
 
 <p>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=🤖+AI+Developer;🧠+LLMs+%7C+RAG+%7C+Agents;📊+Data+Engineering+%7C+ETL+Pipelines;⚡+FastAPI+%7C+Python+%7C+Vue.js;☁️+Docker+%7C+Cloud+%7C+MLOps"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=🤖+AI+Developer;🧠+LLMs+%7C+RAG+%7C+Agents;📊+Data+Engineering+%7C+ETL+Pipelines;⚡+FastAPI+%7C+Python+%7C+Vue.js;☁️+Docker+%7C+AWS+%7C+MLOps"/>
 </p>
 
 <p>
@@ -20,10 +20,10 @@
 
 ```python
 developer = {
-    "nombre":    "Alejandro",
-    "rol":       ["AI Developer", "Data Engineer", "ML Engineer"],
-    "foco":      ["LLMs", "RAG", "AI Agents", "Data Pipelines"],
-    "stack":     ["Python", "FastAPI", "Vue.js", "Docker"],
+    "nombre":      "Alejandro",
+    "rol":         ["AI Developer", "Data Engineer", "ML Engineer"],
+    "foco":        ["LLMs", "RAG", "AI Agents", "Data Pipelines"],
+    "stack":       ["Python", "FastAPI", "Vue.js", "Docker"],
     "actualmente": "Construyendo soluciones con IA Generativa 🚀"
 }
 ```
@@ -32,47 +32,57 @@ developer = {
 
 ## 🛠️ Tech Stack
 
-### 🔤 Lenguajes
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,bash&theme=dark"/>
-  <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
+<div align="center">
 
-### 🤖 AI & Machine Learning
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark"/>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LlamaIndex-7C3AED?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FAISS-00599C?style=for-the-badge&logoColor=white"/>
-</p>
+| 🔤 Lenguajes | 🤖 AI & ML Frameworks |
+|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=python,javascript,bash&theme=dark"/> | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark"/> |
 
-### ⚙️ Backend & APIs
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=dark"/>
-</p>
+| ⚙️ Backend | 🎨 Frontend | 🗄️ Bases de Datos |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=dark"/> | <img src="https://skillicons.dev/icons?i=vue&theme=dark"/> | <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark"/> |
 
-### 🎨 Frontend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vue&theme=dark"/>
-</p>
+| ☁️ DevOps & Cloud | |
+|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=docker,aws,linux,git&theme=dark"/> | |
 
-### 🗄️ Bases de Datos
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark"/>
-</p>
+</div>
 
-### 🚀 DevOps & Cloud
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github&theme=dark"/>
-</p>
+<div align="center">
+
+**Ecosistema IA:**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7C3AED?style=flat-square&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-00599C?style=flat-square&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+</div>
+
+---
+
+## 🏆 Certificaciones
+
+<div align="center">
+
+| Certificación | Plataforma | Verificar |
+|:--------------|:----------:|:---------:|
+| 🔬 IBM Data Science Professional Certificate | ![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white) | [Ver credencial](#) |
+| 🧠 Machine Learning Specialization | ![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white) · DeepLearning.AI | [Ver credencial](#) |
+| 🐼 Pandas | ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) | [Ver certificado](https://www.kaggle.com/learn/certification/xbits3/pandas) |
+| 🤖 Intro to Machine Learning | ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) | [Ver certificado](https://www.kaggle.com/learn/certification/xbits3/intro-to-machine-learning) |
+| 📈 Intermediate Machine Learning | ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) | [Ver certificado](https://www.kaggle.com/learn/certification/xbits3/intermediate-machine-learning) |
+| 📊 Data Visualization | ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) | [Ver certificado](https://www.kaggle.com/learn/certification/xbits3/data-visualization) |
+| 🔬 Intro to Deep Learning | ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) | [Ver certificado](https://www.kaggle.com/learn/certification/xbits3/intro-to-deep-learning) |
+
+</div>
 
 ---
 
@@ -130,30 +140,17 @@ Sistema multi-agente autónomo con herramientas y memoria.
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF"/>
-</div>
-
-<div align="center">
-  <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=tokyonight&hide_border=true&background=0d1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF"/>
-</div>
-
----
-
 ## 📚 Actualmente trabajando en
 
 <div align="center">
 
 | 🎯 Área | 📌 Actividad |
-|---------|-------------|
+|:--------|:------------|
 | 🤖 IA Generativa | Aplicaciones con LLMs y prompting avanzado |
 | 🧠 RAG Systems | Búsqueda semántica y retrieval pipelines |
 | 🕹️ AI Agents | Sistemas multi-agente autónomos |
 | 📊 Data Engineering | Pipelines ETL escalables |
-| ☁️ MLOps | Deploy de modelos con Docker |
+| ☁️ MLOps | Deploy de modelos con Docker y AWS |
 
 </div>
 
@@ -164,6 +161,7 @@ Sistema multi-agente autónomo con herramientas y memoria.
 ## 📫 Conectemos
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/TU_USUARIO)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](#)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu@email.com)
 
