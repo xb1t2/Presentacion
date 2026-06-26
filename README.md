@@ -6,12 +6,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=🤖+AI+Developer;🧠+LLMs+%7C+RAG+%7C+Agents;📊+Data+Engineering+%7C+ETL+Pipelines;⚡+FastAPI+%7C+Python+%7C+Vue.js;☁️+Docker+%7C+AWS+%7C+MLOps"/>
 </p>
 
-<p>
-<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&style=for-the-badge&color=0d1117&labelColor=58A6FF&label=VISITAS"/>
-<img src="https://img.shields.io/github/followers/TU_USUARIO?style=for-the-badge&color=0d1117&labelColor=58A6FF&label=SEGUIDORES"/>
-<img src="https://img.shields.io/github/stars/TU_USUARIO?style=for-the-badge&color=0d1117&labelColor=58A6FF&label=STARS"/>
-</p>
-
 </div>
 
 ---
@@ -163,9 +157,8 @@ Sistema multi-agente autónomo con herramientas y memoria.
 ## 📫 Conectemos
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/TU_USUARIO)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu@email.com)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/Xb1t2)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alcabcast@gmail.com)
 
 ---
 
