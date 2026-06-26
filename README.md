@@ -89,8 +89,10 @@ developer = {
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AI Assistant
-Asistente conversacional con memoria persistente usando LLM + RAG.
+### 🤖 EVA
+Plataforma AI Saas con capacidades de trabajo autonomo 
+
+![Demo](./assets/gift1.gif)
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
@@ -112,22 +114,6 @@ Pipeline ETL escalable para procesamiento y análisis de datos.
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 ML API
-API de producción para servir modelos de Machine Learning.
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ AI Agent
-Sistema multi-agente autónomo con herramientas y memoria.
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
 
 </td>
 </tr>
