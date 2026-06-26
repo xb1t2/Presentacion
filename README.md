@@ -102,9 +102,10 @@ Plataforma AI Saas con capacidades de trabajo autonomo
 </td>
 <td width="50%" valign="top">
 
-### 📊 Data Pipeline
-Pipeline ETL escalable para procesamiento y análisis de datos.
+### 📊 Aphaboost
+Plataforma de escritorio de analisis cuantitativo y creacion de estrategias mediantes papers de Arxiv.
 
+![Demo](./assets/gift2.gif)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
